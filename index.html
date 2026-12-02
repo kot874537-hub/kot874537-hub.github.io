@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Небольшой путеводитель по миру кофе: напитки, способы приготовления и вдохновение для кофейной паузы.">
   <title>Зёрна и моменты — сайт о кофе</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="sidebar.css">
   <style>
     :root { --cream:#f5f0e7; --ink:#292018; --muted:#75675b; --coffee:#714b36; --line:#ded3c5; --accent:#d69a64; }
     * { box-sizing:border-box; }
@@ -53,13 +55,16 @@
   </style>
 </head>
 <body>
-  <header><nav class="wrap" aria-label="Основная навигация"><a class="logo" href="#top">зёрна <span>&</span> моменты</a><div class="nav-links"><a href="coffee.html">Виды кофе</a><a href="food.html">Еда</a><a href="munich.html">Кофе в Мюнхене</a></div></nav></header>
-  <main>
+  <header class="site-header"><nav class="wrap" aria-label="Основная навигация"><div class="brand"><button id="menu-toggle" class="menu-toggle" type="button" aria-label="Открыть или свернуть боковое меню" aria-controls="sidebar" aria-expanded="true">☰</button><a class="logo" href="index.html">зёрна <span>&</span> моменты</a></div><div class="nav-links fallback-nav"><a href="coffee.html">Виды кофе</a><a href="food.html">Еда</a><a href="munich.html">Кофе в Мюнхене</a></div></nav></header>
+  <div class="app-layout"><aside id="sidebar" class="sidebar" aria-label="Разделы сайта"><nav class="side-nav" aria-label="Боковое меню"><a href="index.html" data-page="home" class="side-link active" aria-current="page"><span class="side-icon" aria-hidden="true">⌂</span><span class="side-label">Главная</span></a><a href="coffee.html" data-page="coffee" class="side-link"><span class="side-icon" aria-hidden="true">☕</span><span class="side-label">Виды кофе</span></a><a href="food.html" data-page="food" class="side-link"><span class="side-icon" aria-hidden="true">🥐</span><span class="side-label">Еда в кофейне</span></a><a href="munich.html" data-page="munich" class="side-link"><span class="side-icon" aria-hidden="true">📍</span><span class="side-label">Кофе в Мюнхене</span></a></nav></aside><button class="menu-backdrop" type="button" aria-label="Закрыть меню" tabindex="-1"></button><div class="page-area">
+  <main id="home-content">
     <div class="hero" id="top"><div class="wrap"><div class="hero-content"><div class="eyebrow">Маленькое удовольствие каждый день</div><h1>Время для<br>хорошего кофе.</h1><p>Замедлитесь, вдохните аромат и откройте для себя удивительный мир кофе — от первого зёрнышка до последнего глотка.</p><a class="button" href="coffee.html">Открыть мир кофе →</a></div></div></div>
     <section id="drinks"><div class="wrap"><div class="section-head"><div class="eyebrow">Найдите свой вкус</div><h2>Кофе бывает разным</h2><p>Крепкий и насыщенный или нежный и молочный — для каждого настроения найдётся своя чашка. <a href="coffee.html">Все виды кофе →</a></p><p>Ищете место в городе? <a href="munich.html">Кофейни и цены в Мюнхене →</a> · <a href="food.html">Что попробовать из еды →</a></p></div><div class="cards"><article class="card"><span class="number">01 / КЛАССИКА</span><h3>Эспрессо</h3><p>Маленькая чашка с насыщенным вкусом и ярким ароматом. Основа для многих любимых кофейных напитков.</p></article><article class="card"><span class="number">02 / НЕЖНОСТЬ</span><h3>Капучино</h3><p>Эспрессо и взбитое молоко с воздушной пенкой. Сбалансированный вкус для неспешного утра.</p></article><article class="card"><span class="number">03 / ЛЕГКОСТЬ</span><h3>Фильтр-кофе</h3><p>Чистый и мягкий вкус, который раскрывает оттенки зёрен. Отличный выбор для долгого разговора.</p></article></div></div></section>
     <section class="about" id="brew"><div class="wrap about-grid"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Чашка кофе и кофейные зёрна" loading="lazy"><div><div class="eyebrow">Готовим дома</div><h2>Вкус начинается<br>с деталей</h2><p>Чтобы сделать хорошую чашку, не обязательно быть бариста. Начните с простых вещей и экспериментируйте.</p><ul class="tips"><li>Выбирайте свежие зёрна и храните их в закрытой упаковке.</li><li>По возможности перемалывайте кофе перед приготовлением.</li><li>Используйте чистую воду и подбирайте пропорции по вкусу.</li><li>Пробуйте разные способы заваривания и находите свой любимый.</li></ul></div></div></section>
     <section class="closing" id="about"><div class="eyebrow">Пауза, которая вдохновляет</div><h2>Хороший день начинается с момента для себя.</h2><p>Пусть в нём всегда найдётся место чашке кофе.</p></section>
   </main>
-  <footer><div class="wrap"><span>зёрна & моменты</span><span>С любовью к кофе ☕</span></div></footer>
+  <div id="page-content" class="dynamic-page" hidden></div><div id="page-status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer><div class="wrap"><span>зёрна & моменты</span><span>С любовью к кофе ☕</span></div></footer></div></div>
+  <script src="sidebar.js" defer></script>
 </body>
 </html>
