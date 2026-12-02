@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Небольшой путеводитель по миру кофе: напитки, способы приготовления и вдохновение для кофейной паузы.">
+  <title>Зёрна и моменты — сайт о кофе</title>
+  <style>
+    :root { --cream:#f5f0e7; --ink:#292018; --muted:#75675b; --coffee:#714b36; --line:#ded3c5; --accent:#d69a64; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family:Arial, sans-serif; line-height:1.6; }
+    a { color:inherit; }
+    .wrap { width:min(1120px, calc(100% - 48px)); margin:auto; }
+    header { padding:22px 0; background:var(--cream); }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .logo { font-family:Georgia,serif; font-weight:bold; font-size:21px; text-decoration:none; letter-spacing:-.5px; }
+    .logo span { color:var(--coffee); }
+    .nav-links { display:flex; gap:30px; font-size:14px; }
+    .nav-links a { text-decoration:none; }
+    .nav-links a:hover { color:var(--coffee); }
+    .hero { min-height:570px; display:flex; align-items:center; color:#fffaf3; background:linear-gradient(90deg,rgba(30,19,13,.87),rgba(30,19,13,.3)), url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1920&q=85') center/cover; }
+    .hero-content { max-width:650px; padding:95px 0; }
+    .eyebrow { font-size:12px; letter-spacing:3px; font-weight:bold; text-transform:uppercase; color:var(--accent); }
+    h1,h2,h3 { font-family:Georgia,serif; line-height:1.1; }
+    h1 { font-size:clamp(48px,7vw,82px); font-weight:normal; margin:20px 0; letter-spacing:-2px; }
+    .hero p { font-size:18px; color:#eee1d6; max-width:500px; }
+    .button { display:inline-block; margin-top:20px; padding:14px 25px; border-radius:3px; background:var(--cream); color:var(--ink); text-decoration:none; font-size:14px; font-weight:bold; }
+    .button:hover { background:#fff; }
+    section { padding:90px 0; }
+    .section-head { max-width:610px; margin-bottom:40px; }
+    .section-head h2, .about h2 { margin:12px 0 18px; font-size:clamp(36px,4vw,52px); font-weight:normal; }
+    .section-head p, .about p { color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .card { background:#fffdf9; border:1px solid var(--line); padding:30px; min-height:245px; }
+    .number { color:#ae8160; font-size:13px; letter-spacing:2px; }
+    .card h3 { font-size:27px; margin:24px 0 12px; font-weight:normal; }
+    .card p { color:var(--muted); margin:0; font-size:15px; }
+    .about { background:#e9dfd0; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+    .about img { width:100%; height:400px; object-fit:cover; display:block; }
+    .tips { padding-left:20px; color:var(--ink); }
+    .tips li { margin:10px 0; padding-left:4px; }
+    .closing { text-align:center; background:#38281f; color:#f9efe5; padding:65px 24px; }
+    .closing h2 { font-weight:normal; font-size:clamp(32px,4vw,46px); margin:10px 0; }
+    .closing p { color:#d6c3b4; margin-bottom:0; }
+    footer { padding:24px 0; color:var(--muted); font-size:13px; }
+    footer .wrap { display:flex; justify-content:space-between; gap:20px; }
+    :focus-visible { outline:3px solid #b66c37; outline-offset:4px; }
+    @media(max-width:700px) { .wrap { width:min(100% - 32px,1120px); } .nav-links { gap:15px; font-size:13px; } .hero { min-height:500px; } section { padding:65px 0; } .cards,.about-grid { grid-template-columns:1fr; } .about-grid { gap:30px; } .about img { height:280px; } .card { min-height:0; } }
+    @media(max-width:400px) { nav { align-items:flex-start; flex-direction:column; } .nav-links { flex-wrap:wrap; } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header><nav class="wrap" aria-label="Основная навигация"><a class="logo" href="#top">зёрна <span>&</span> моменты</a><div class="nav-links"><a href="#drinks">Напитки</a><a href="#brew">Приготовление</a><a href="#about">О кофе</a></div></nav></header>
+  <main>
+    <div class="hero" id="top"><div class="wrap"><div class="hero-content"><div class="eyebrow">Маленькое удовольствие каждый день</div><h1>Время для<br>хорошего кофе.</h1><p>Замедлитесь, вдохните аромат и откройте для себя удивительный мир кофе — от первого зёрнышка до последнего глотка.</p><a class="button" href="#drinks">Узнать больше ↓</a></div></div></div>
+    <section id="drinks"><div class="wrap"><div class="section-head"><div class="eyebrow">Найдите свой вкус</div><h2>Кофе бывает разным</h2><p>Крепкий и насыщенный или нежный и молочный — для каждого настроения найдётся своя чашка.</p></div><div class="cards"><article class="card"><span class="number">01 / КЛАССИКА</span><h3>Эспрессо</h3><p>Маленькая чашка с насыщенным вкусом и ярким ароматом. Основа для многих любимых кофейных напитков.</p></article><article class="card"><span class="number">02 / НЕЖНОСТЬ</span><h3>Капучино</h3><p>Эспрессо и взбитое молоко с воздушной пенкой. Сбалансированный вкус для неспешного утра.</p></article><article class="card"><span class="number">03 / ЛЕГКОСТЬ</span><h3>Фильтр-кофе</h3><p>Чистый и мягкий вкус, который раскрывает оттенки зёрен. Отличный выбор для долгого разговора.</p></article></div></div></section>
+    <section class="about" id="brew"><div class="wrap about-grid"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Чашка кофе и кофейные зёрна" loading="lazy"><div><div class="eyebrow">Готовим дома</div><h2>Вкус начинается<br>с деталей</h2><p>Чтобы сделать хорошую чашку, не обязательно быть бариста. Начните с простых вещей и экспериментируйте.</p><ul class="tips"><li>Выбирайте свежие зёрна и храните их в закрытой упаковке.</li><li>По возможности перемалывайте кофе перед приготовлением.</li><li>Используйте чистую воду и подбирайте пропорции по вкусу.</li><li>Пробуйте разные способы заваривания и находите свой любимый.</li></ul></div></div></section>
+    <section class="closing" id="about"><div class="eyebrow">Пауза, которая вдохновляет</div><h2>Хороший день начинается с момента для себя.</h2><p>Пусть в нём всегда найдётся место чашке кофе.</p></section>
+  </main>
+  <footer><div class="wrap"><span>зёрна & моменты</span><span>С любовью к кофе ☕</span></div></footer>
+</body>
+</html>
